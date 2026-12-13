@@ -11,6 +11,8 @@
 4. [DC-анализ и результаты](steps/04-dc-analysis.md)
 5. [Корректировка делителя](steps/05-correction.md)
 
+Полная пошаговая версия для печати: [PDF-отчёт](Report.pdf), исходный текст: [Report.md](Report.md).
+
 ## Файлы
 
 - `source/divider_schematic.cir` — графическая схема Micro-Cap.

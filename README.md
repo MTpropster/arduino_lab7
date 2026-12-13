@@ -24,6 +24,8 @@
 ## Файлы
 
 - [Пошаговые описания](microcap/steps/)
+- [Полный PDF-отчёт с пошаговой инструкцией](microcap/Report.pdf)
+- [Исходный текст отчёта](microcap/Report.md)
 - [Нативная схема Micro-Cap](microcap/source/divider_schematic.cir)
 - [SPICE netlist](microcap/source/divider.ckt)
 - [Скорректированный SPICE netlist](microcap/source/divider_corrected.ckt)
