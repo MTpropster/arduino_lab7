@@ -17,6 +17,19 @@
 
 В `Passive Components` также есть отдельный компонент `Zener`. Текущий исходник использует `Diode` с моделью `DZ5V1`, поэтому для повторения именно этой схемы выбирай `Diode` и задавай модель, а не заменяй его на `Zener` без изменения netlist.
 
+## Скриншоты выбора компонентов
+
+**Источник напряжения:** `Analog Primitives → Waveform Sources → Voltage Source`.
+
+![Voltage Source в Waveform Sources](../компоненты/00-01-voltage-source.png)
+
+**Пассивные компоненты:** `Resistor`, `Capacitor` и используемый здесь `Diode`. Компонент `Zener` не выделен: текущий netlist задаёт обратный пробой для `Diode` моделью `DZ5V1`.
+
+![Resistor, Capacitor и Diode в Passive Components](../компоненты/00-02-passive-components.png)
+
+**Общий узел:** `Analog Primitives → Connectors → Ground`.
+
+![Ground в Connectors](../компоненты/00-03-ground.png)
 ## Подготовка
 
 1. В панели Components раскрой `Analog Primitives`.
@@ -29,3 +42,5 @@
 Далее перейти к [созданию схемы](01-schematic.md).
 
 > Текущий график показывает около 5,41 В при V1 = 30 В, поэтому ограничение до 5,1 В ещё не подтверждено. Подробности приведены в [шаге 3](03-dc-analysis.md).
+
+
