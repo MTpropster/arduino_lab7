@@ -12,6 +12,6 @@ D1 0 2 DZ5V1
 
 .OP
 .DC V1 0 30 0.5
-.PLOT DC V(2)
+.PLOT DC V(2) V(1)
 
 .END
