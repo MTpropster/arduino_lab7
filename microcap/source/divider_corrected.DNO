@@ -1,0 +1,150 @@
+********************************************************************************
+***              Micro-Cap 12.0.2.1 (32 bit) Evaluation Version              ***
+***                                                                          ***
+***                                                                          ***
+***                     DC Analysis of divider_corrected                     ***
+***                           13.12.2026 20:54:14                            ***
+********************************************************************************
+Limits
+======
+Variable 1 Method        Linear
+Variable 1 Name          V1
+Variable 1 Range         30,0,0.5
+Variable 2 Method        None
+Variable 2 Name          
+Variable 2 Range         
+Temperature              List 27
+Number of Points         60
+Maximum Change %         5
+Run Options              Normal
+Auto Scale Ranges        On
+Accumulate Plots         Off
+Ignore Expression Errors Off
+
+
+*****************************************************
+***                Temperature=27                 ***
+*****************************************************
+
+Temperature=27
+
+Model parameters for devices of type Diode
+==========================================
+Instance:              D1   
+Using model:        DZ5V1   
+LEVEL                   1(*)
+AF                 1.000 (*)
+BV                 5.100    
+CJO                0.000 (*)
+EG                 1.110 (*)
+FC               500.000m(*)
+IBV                1.000m   
+IBVL               0.000 (*)
+IKF                0.000 (*)
+IS                10.000f   
+ISR                0.000 (*)
+KF                 0.000 (*)
+M                500.000m(*)
+N                  1.200    
+NBV                1.000 (*)
+NBVL               1.000 (*)
+NR                 2.000 (*)
+RL                 0.000 (*)
+RS                 0.000 (*)
+T_ABS           UNDEFINED(*)
+T_MEASURED      UNDEFINED(*)
+T_REL_GLOBAL    UNDEFINED(*)
+T_REL_LOCAL     UNDEFINED(*)
+TBV1               0.000 (*)
+TBV2               0.000 (*)
+TIKF               0.000 (*)
+TRS1               0.000 (*)
+TRS2               0.000 (*)
+TT                 0.000 (*)
+VJ                 1.000 (*)
+XTI                3.000 (*)
+(*) Default Parameter
+
+
+
+DC Operating Point Voltages
+===========================
+Node         Voltage  Node         Voltage 
+1            30.000   2             4.648  
+
+
+Operating Point for Devices of Type Diode
+=========================================
+Instance:                 D1
+Using model:           DZ5V1
+
+Capacitance Terms:
+CAP                   0.000 
+
+Current Terms:
+ID                 -476.363p
+
+Resistance Terms:
+REQ                65.793MEG
+
+Voltage Terms:
+VD                   -4.648 
+
+Power DC Terms:
+PD                    2.214n
+PS                    0.000 
+
+DC Pin Currents:
+Id                 -476.363p
+
+Condition:
+State                  ZENER
+
+Device Variables:
+area                  1.000 
+ic                    0.000 
+
+
+
+Operating Point for Devices of Type Resistor
+============================================
+Instance:                  R1              R2
+V                     25.352           4.648 
+Power DC Terms:
+PD                    53.561m          9.819m
+
+DC Pin Currents:
+Ir                     2.113m          2.113m
+
+Device Variables:
+tc1                    0.000           0.000 
+tc2                    0.000           0.000 
+
+
+
+Operating Point for Devices of Type Capacitor
+=============================================
+Instance:                  C1
+V                      4.648 
+Power DC Terms:
+PS                     0.000 
+
+DC Pin Currents:
+Ic                     0.000 
+
+Device Variables:
+ic                     0.000 
+
+
+
+Operating Point for Devices of Type SPICE Source
+================================================
+Instance:                 V1
+V                    30.000 
+Power DC Terms:
+PG                   63.380m
+
+DC Pin Currents:
+ISource              -2.113m
+
+
