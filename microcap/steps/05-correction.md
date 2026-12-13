@@ -46,7 +46,7 @@
 
 Файл `divider_corrected.ckt` выводит обе кривые командой `.PLOT DC V(2) V(1)`, чтобы на рисунке одновременно были видны выход и вход.
 
-Снимки настройки и запуска: [R1 = 12k](../images/step-05-correction/01-set-r1-12k.png), [открытие нового netlist](../images/step-05-correction/02-open-corrected-netlist.png), [netlist до исправления графика](../images/step-05-correction/03-netlist-before-plot-fix.png).
+Снимки настройки и запуска: [R1 = 12k](../images/step-05-correction/01-set-r1-12k.png), [открытие нового netlist](../images/step-05-correction/02-open-corrected-netlist.png), [netlist и команды анализа](../images/step-05-correction/03-netlist-and-dc-commands.png).
 
 Для графической схемы замени значение R1 на 12k, проверь подключения V1−, R2, C1 и D1 к общему Ground, затем сохрани отдельную копию `.cir`. Исходный вариант из шага 4 оставь как базовый результат сравнения.
 
