@@ -13,7 +13,7 @@
 
 - `source/divider_schematic.cir` - графическая схема Micro-Cap.
 - `source/divider.ckt` - SPICE netlist с моделью и DC-командами.
-- `images/step-00-components/` - выбор компонентов в палитре.
+- `images/step-00-components/` - выбор компонентов в палитре и снимки их параметров.
 - `images/step-01-schematic/` - сборка схемы, повороты деталей и черновой снимок проводки.
 - `images/step-02-netlist/` - модель и SPICE-команды.
 - `images/step-03-analysis/` - результат DC-анализа.
