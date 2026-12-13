@@ -1,0 +1,17 @@
+* Lab 7 ISvMiR - corrected divider for a 0...30 V sensor output
+* Divider output remains below 5 V without relying on zener breakdown.
+* V1 -> R1 (12k) -> node 2; R2 (2.2k), C1 and D1 are parallel to ground.
+
+V1 1 0 DC 22.5
+R1 1 2 12K
+R2 2 0 2.2K
+C1 2 0 100N
+D1 0 2 DZ5V1
+
+.MODEL DZ5V1 D(IS=1E-14 N=1.2 BV=5.1 IBV=1E-3)
+
+.OP
+.DC V1 0 30 0.5
+.PLOT DC V(2) V(1)
+
+.END
