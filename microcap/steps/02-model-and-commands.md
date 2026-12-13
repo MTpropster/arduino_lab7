@@ -36,6 +36,6 @@ D1 0 2 DZ5V1
 
 ## Подтверждение
 
-![Текстовый netlist Micro-Cap](../images/step-02-netlist.png)
+![Текстовый netlist Micro-Cap](../images/step-02-netlist/step-02-netlist.png)
 
 На снимке показан текстовый SPICE-файл. Для Micro-Cap это штатный способ представить и выполнить netlist; его расширение `.ckt`. Нативная графическая схема имеет расширение `.cir`.

@@ -21,15 +21,15 @@
 
 **Источник напряжения:** `Analog Primitives → Waveform Sources → Voltage Source`.
 
-![Voltage Source в Waveform Sources](../компоненты/00-01-voltage-source.png)
+![Voltage Source в Waveform Sources](../images/step-00-components/voltage-source-palette.png)
 
 **Пассивные компоненты:** `Resistor`, `Capacitor` и используемый здесь `Diode`. Компонент `Zener` не выделен: текущий netlist задаёт обратный пробой для `Diode` моделью `DZ5V1`.
 
-![Resistor, Capacitor и Diode в Passive Components](../компоненты/00-02-passive-components.png)
+![Resistor, Capacitor и Diode в Passive Components](../images/step-00-components/passive-components-palette.png)
 
 **Общий узел:** `Analog Primitives → Connectors → Ground`.
 
-![Ground в Connectors](../компоненты/00-03-ground.png)
+![Ground в Connectors](../images/step-00-components/ground-palette.png)
 ## Подготовка
 
 1. В панели Components раскрой `Analog Primitives`.
