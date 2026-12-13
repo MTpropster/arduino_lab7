@@ -1,0 +1,23 @@
+* Lab 7 ISvMiR. Delitel napryazheniya dlya vyhoda PNP-datchika PS2-39-N51-C4
+* Shema: V1 (vyhod datchika) -> R1 -> uzel 2 (vhod Arduino) -> R2 -> 0
+* Zashchita vhoda: stabilitron DZ5V1 (5.1 V) i kondensator C1 (100 nF) parallelno R2
+* Raschet: U(2) = V1 * R2 / (R1 + R2) = 22.5 * 2.2k / 12.2k = 4.06 V
+*
+V1 1 0 DC 22.5
+R1 1 2 10K
+R2 2 0 2.2K
+C1 2 0 100N
+D1 0 2 DZ5V1
+.model DZ5V1 D(IS=1E-14 N=1.2 BV=5.1 IBV=1E-3)
+
+* Rabochaya tochka pri 24 V pitaniya datchika
+.op
+
+* Proverka pri perehode pitaniya 0..30 V (krivaya vyhoda delitelya i ogranichenie)
+.dc V1 0 30 0.5
+
+* Grafik: napryazhenie na vhode Arduino i na vyhode datchika
+.plot dc V(2) V(1)
+
+.end
+;$SpiceType=AMBIGUOUS
